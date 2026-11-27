@@ -1,0 +1,4 @@
+interface:
+  display_name: "Watchdog Blind-spot Audit"
+  short_description: "Find false-green checks and unsafe recovery branches."
+  default_prompt: "Use $watchdog-blind-spot-audit to inspect this self-healing script for silent failures and false-green recovery decisions."

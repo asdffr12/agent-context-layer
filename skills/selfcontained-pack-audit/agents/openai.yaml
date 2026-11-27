@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self-contained Pack Audit"
+  short_description: "Audit portable packages for broken links and leaked secrets."
+  default_prompt: "Use $selfcontained-pack-audit to check this delivery package for broken references, exposed secrets, rendering errors, and ZIP filename problems."

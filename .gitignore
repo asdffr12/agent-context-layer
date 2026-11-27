@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Generated local state and evidence
+acl-state/
+demo-output/
+integration-output/
+integration-input/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+mcp.json
+codex.config.toml
+inventory.json
+
+# Local secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+auth.json
+token.json
+secrets.json

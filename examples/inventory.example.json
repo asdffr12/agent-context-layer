@@ -1,0 +1,30 @@
+{
+  "assets": [
+    {
+      "id": "example-project",
+      "name": "Example Project",
+      "category": "project",
+      "path": "${ACL_PROJECT_ROOT}",
+      "origin": "original",
+      "narrative": "core",
+      "capabilities": ["documentation", "demo"],
+      "entrypoints": ["README.md", "pyproject.toml"]
+    }
+  ],
+  "mcp_configs": [
+    {
+      "client": "example-client",
+      "path": "${ACL_MCP_CONFIG}"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "example-dataset",
+      "name": "Example Dataset",
+      "kind": "sqlite-local",
+      "path": "${ACL_DATASET}",
+      "access": "local",
+      "write": false
+    }
+  ]
+}

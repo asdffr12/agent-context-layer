@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Layer ROI Audit"
+  short_description: "Measure LLM proxy and optimization ROI with real workloads."
+  default_prompt: "Use $llm-layer-roi-audit to measure whether this optimization layer saves time or money across direct, proxy-only, and optimized channels."
